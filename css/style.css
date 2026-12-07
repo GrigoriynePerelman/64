@@ -1,148 +1,55 @@
 *, *::before, *::after {
     box-sizing: border-box;
 }
+
 body {
     font-family: "Times New Roman";
-    background-color:rgb(247, 248, 176);
-    margin: 0; /* Убираем стандартные отступы браузера (изучим в главе 18) */
-    padding: 20px; /* Добавляем немного воздуха по краям (изучим в главе 18) */
+    background-color: rgb(247, 248, 176);
+    margin-left: 0px;
+    margin-bottom: 0px;
 }
 
-header {
-    background-color:lch(96.91% 1.77 19.16);
-    text-align:top;
-    position: sticky;
-    left: 20%;
-    right:0%;
-    top: 0%;
-    height: 20%;
-    z-index: 2
-}
- .for_header {
-    background-color:lch(96.91% 1.77 19.16);
-    text-align:top;
-    display: inline-block;
-    position: sticky;
-    left: 0%;
-    right:0%;
-    top: 0%;
-    height: 20%;
-    z-index: 2
- }
-
-nav {
-    display: inline-block;
-    font-size: 24px; 
-    background-color:#86a866;
-    overflow: auto;
-    width: 20%;  
-    vertical-align: top;
-    right: 20%;
-    position: sticky;
-    left: 0%;
-    top: 20%;
-}
-
-h1, h2, h3 {
-    font-family: "Times New Roman", Arial, monospace;
-    color:rgb(0, 0, 0);
-    text-align: center;
-}
-
-h1 {
-   font-size: 24px; 
-    font-weight: 800;
-}
-
-h2 {
-    font-size: 23px; 
-    font-weight: 700;
-} 
-
-h3 {
-    font-size: 22px; 
-    font-weight: 600;
-}
-
-span {
-    color:rgba(148, 0, 0, 0.83);
+.site-header {
+    position: fixed;
+    background-color: rgb(250, 250, 249);
+    left: 0px;
+    top: 0px;
+    right: 0px;
+    padding: 0px 10px 0px 10px;
+    z-index: 100;
+    font-size: 20px;
 }
 
 main {
-    font-size: 20px;
-    font-weight: 200;
     display: inline-block;
-    width: 72%;
-    margin-top: 10px;
     vertical-align: top;
-    position: relative;
-    left:1%;
-    top: 10%;
-    padding-top: 10%;
+    padding-top: 105px;
+    width: 80%;
+    top: 90px;   
 }
 
-p {
-    text-align: left;
-    font-size: 20px;
-    color: #333;
-    margin-bottom: 5px;
+.for_header {
+    position: absolute;
+    left: 140px;
+    bottom: 25px;
 }
 
-a {
-    text-decoration: underline;
-}
-
-div {
-    text-align: center;
-}
-
-.interes_fact {
-    font-style: italic;
-    font-size: 18px;
-    background-color: #c5e286;
-}
-
-button {
-    background-color: #b58863;
-}
-
-.button {
-    background-color: #b58863;
-    display: block;
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-}
-
-figure figcaption {
-    color:rgb(131, 105, 13);
-}
-
-a:hover {
-    text-decoration: none;
-    color: blueviolet;
-}
-
-button:focus {
-    background-color:rgba(98, 6, 6, 0.619);
-}
-
-input:focus, textarea:focus, optgroup:focus {
-    background-color:#86a866;
-}
-
-h2::before {
-    content:"♘";
-    color: brown; 
-    background-color: none;
+nav {
+    display: inline-block;
+    position: sticky;
+    vertical-align: top;
+    background-color: rgb(114, 149, 81);
+    width: 18%;
+    height: 400px;
+    top: 100px;
+    left: 0px;
+    margin: 0px;
 }
 
 footer {
-    position: relative;
-    left: 21%;
     display: block;
-    background-color:#b58863
+    position: relative;
+    left: 18%;
+    margin-bottom: 0px;
+    background-color: rgb(247, 248, 176);
 }
-
